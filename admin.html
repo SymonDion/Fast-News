@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Panel</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="admin-login" id="loginBox">
+  <h2>Admin Login</h2>
+  <input type="password" id="adminPassword" placeholder="Enter password">
+  <button onclick="login()">Login</button>
+</div>
+
+<div class="admin-dashboard hidden" id="dashboard">
+  <h2>📝 Post Breaking News</h2>
+
+  <input type="text" id="title" placeholder="News Title">
+  <textarea id="content" placeholder="News Content"></textarea>
+  <input type="text" id="image" placeholder="Image URL (optional)">
+  <button onclick="addPost()">Publish</button>
+
+  <h3>🗑 Manage Posts</h3>
+  <div id="adminPosts"></div>
+</div>
+
+<script src="admin.js"></script>
+</body>
+</html>
